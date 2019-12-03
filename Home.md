@@ -21,4 +21,7 @@ Any collaboration/donation is always welcome, just get in touch and we will disc
 franciscojose.alcazarescuder@gmail.com
 
 PLAN AND EXECUTION:
-20191209 - Start requirements gathering contacting ASOCIDE and ONCE to also find any other international entity out.
+- 20191209 - Start requirements gathering contacting ASOCIDE and ONCE to also find any other international entity out.
+
+PENDING/TECH TESTS AND SO (ANY HELP IS WELCOME)
+- Check if Google/Angular Material HAPTICS API is covering requirements for Android and iOS.
